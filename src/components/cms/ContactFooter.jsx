@@ -43,7 +43,7 @@ function ContactFooter({ contactData }) {
 
         <section className="col-span-12 border border-zinc-300 p-5 md:col-span-6">
           <h3 className="font-['League_Spartan'] text-2xl uppercase tracking-[0.01em] text-zinc-950">
-            Ubicacion y horario
+            Ubicacion
           </h3>
           <address className="mt-4 not-italic text-zinc-800">
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-zinc-500">
@@ -51,11 +51,11 @@ function ContactFooter({ contactData }) {
             </p>
             <p className="mt-1 text-base">{contactData.location.address}</p>
           </address>
-          <ul className="mt-4 space-y-2 text-sm text-zinc-700 md:text-base">
+          {/* <ul className="mt-4 space-y-2 text-sm text-zinc-700 md:text-base">
             {contactData.schedule.map((line) => (
               <li key={line}>{line}</li>
             ))}
-          </ul>
+          </ul> */}
         </section>
       </div>
     </footer>
